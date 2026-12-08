@@ -1,0 +1,38 @@
+{
+  "dates": ["20261217"],
+  "min_contiguous": 2,
+  "preferred_rows": [],
+  "movies": [
+    {
+      "name": "Avengers: Doomsday",
+      "keywords": ["Avengers", "English"],
+      "cinema_keywords": {
+        "AMB MS-Infinity Vision": ["Infinity Vision"]
+      },
+      "enabled": true
+    }
+  ],
+  "cinemas": [
+    {
+      "name": "ALLU Kokapet",
+      "screen_label": "Dolby / Laser 4K Atmos",
+      "base_url": "https://in.bookmyshow.com/cinemas/HYD/allu-cinemas-kokapet/buytickets/ALUC",
+      "format_any": ["Dolby", "LASER 4K ATMOS"],
+      "enabled": true
+    },
+    {
+      "name": "Prasads",
+      "screen_label": "PCX Screen / PCX HDR",
+      "base_url": "https://in.bookmyshow.com/cinemas/HYD/prasads-multiplex-hyderabad/buytickets/PRHN",
+      "format_any": ["PCX Screen", "PCX HDR"],
+      "enabled": true
+    },
+    {
+      "name": "AMB MS-Infinity Vision",
+      "screen_label": "Barco Flagship / HDR",
+      "base_url": "https://in.bookmyshow.com/cinemas/HYD/amb-cinemas-gachibowli-hyderabad/buytickets/AMBH",
+      "format_any": ["BARCO FLAGSHIP", "HDR BY BARCO"],
+      "enabled": true
+    }
+  ]
+}
