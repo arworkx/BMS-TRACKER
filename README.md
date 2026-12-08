@@ -1,6 +1,6 @@
 # BMS Watcher (Termux)
 
-A lightweight BookMyShow showtime and seat-availability watcher built for **Android Termux** (and compatible with macOS/Linux). It monitors configured movies, dates, and cinemas in headless Chromium, verifies actual seat layouts before alerting, and sends instant **Telegram** notifications with direct booking links.
+A lightweight BookMyShow showtime and seat-availability watcher built for **Android Termux** and also compatible with **macOS/Linux**. It monitors configured movies, dates, and cinemas in headless Chromium, verifies actual seat layouts before alerting, and sends instant **Telegram** notifications with direct booking links.
 
 ## Features
 - **Multi-target monitoring** — Expands `movies × dates × cinemas` from `watch_targets.json` into target URLs.
