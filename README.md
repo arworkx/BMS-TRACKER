@@ -1,9 +1,8 @@
-# BMS Watcher (Termux)
+# BMS Watcher (Termux) -- ROOT REQUIRED 
 
 A lightweight BookMyShow showtime and seat-availability watcher built for **Android Termux** (and compatible with macOS/Linux). It monitors configured movies, dates, and cinemas in headless Chromium, verifies actual seat layouts before alerting, and sends instant **Telegram** notifications with direct booking links.
 
 ## Features
-
 - **Multi-target monitoring** — Expands `movies × dates × cinemas` from `watch_targets.json` into target URLs.
 - **Seat-layout verification** — Clicks matching shows and intercepts the decoded seat map to verify real availability before notifying (prevents false alarms).
 - **Seat & row filtering** — Supports `min_contiguous` (minimum adjacent seats) and `preferred_rows`.
@@ -21,6 +20,8 @@ A lightweight BookMyShow showtime and seat-availability watcher built for **Andr
 ## Android Setup (Termux)
 
 ### 1. Prerequisites
+Root access is required to monitor to the fullest): While the script can also run on non-rooted devices, uninterrupted 24/7 background monitoring on Android. setup_termux.sh uses su to automatically whitelist Termux from Android Doze and disable Android's Phantom Process Killer so headless Chromium is never killed while the screen is off.
+Without root: Set Settings → Apps → Termux → Battery → Unrestricted, hold the Termux wake lock, and on Android 12+ disable child/phantom process restrictions via Developer options or a one-time adb shell command from a PC.
 - Install **Termux** from **F-Droid** or GitHub Releases (avoid the outdated Google Play Store build).
 - In Android **Settings → Apps → Termux → Battery**, set battery usage to **Unrestricted**.
 - Create a Telegram bot via `@BotFather` and grab your bot token and chat ID.
