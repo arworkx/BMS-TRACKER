@@ -4,7 +4,7 @@ A lightweight, fully configurable BookMyShow showtime and seat-availability watc
 
 ## Features
 
-- **Fully configurable targets** — Set any combination of **movies**, **dates** (`YYYYMMDD`), **cinemas**, and **screen/format filters** (e.g., Dolby, PCX, IMAX, Laser 4K) in `watch_targets.json`.
+- **Fully configurable targets** — Set any combination of **movies**, **dates** (`YYYYMMDD`), **cinemas**, and **screen/format filters** (e.g., Dolby Cinema, PCX, IMAX, Barco Laser 4K) in `watch_targets.json`.
 - **Seat-layout verification** — Clicks matching shows and intercepts the decoded seat map to verify real availability before notifying (prevents false alarms).
 - **Seat & row preferences** — Filter by minimum adjacent seats (`min_contiguous`) and `preferred_rows` globally, per movie, or per cinema.
 - **Smart alert deduplication** — Tracks state in `.watch_state.json` to avoid duplicate messages, resets after 5 consecutive misses, and applies a 15-minute cooldown to Amber-only updates while notifying immediately on Green shows.
