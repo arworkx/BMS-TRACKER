@@ -31,7 +31,7 @@ Everything is configurable without touching the code:
 ## Android Setup (Termux)
 
 ### 1. Prerequisites
-- **Root access (required to monitor to the fullest):** While the script can run on non-rooted devices, **root is required for full, uninterrupted 24/7 background monitoring** on Android. `setup_termux.sh` uses `su` to automatically whitelist Termux from Android Doze and disable Android's Phantom Process Killer so headless Chromium is never killed while the screen is off.
+- **Root access (required to monitor to the fullest):** While the script can run on non-rooted devices, **root is required for uninterrupted 24/7 background monitoring** on Android. `setup_termux.sh` uses `su` to automatically whitelist Termux from Android Doze and disable Android's Phantom Process Killer so headless Chromium is never killed while the screen is off.
   - *Without root:* Set **Settings → Apps → Termux → Battery → Unrestricted**, hold the Termux wake lock, and on Android 12+ disable child/phantom process restrictions via **Developer options** or a one-time `adb shell` command from a PC.
 - Install **Termux** from **F-Droid** or GitHub Releases (avoid the outdated Google Play Store build).
 - Create a Telegram bot via `@BotFather` and grab your bot token and chat ID.
